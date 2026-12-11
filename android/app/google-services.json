@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11264660783",
+    "project_id": "flutterminichatapp",
+    "storage_bucket": "flutterminichatapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11264660783:android:053dbd340a4dc79eda3dda",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHaf6X0mL3-NpWxbqLDzi2-FOgT1RQB6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
